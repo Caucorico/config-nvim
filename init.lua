@@ -7,6 +7,11 @@ vim.keymap.set('n', '<C-t>', '<C-w>j')
 vim.keymap.set('n', '<C-s>', '<C-w>k')
 vim.keymap.set('n', '<C-r>', '<C-w>l')
 
+-- Pour changer la taille des fenêtres
+vim.keymap.set("n", "<C-A-t>", "<cmd>vertical resize -2<CR>")
+vim.keymap.set("n", "<C-A-s>", "<cmd>vertical resize +2<CR>")
+vim.keymap.set("n", "<C-A-c>", "<cmd>resize -2<CR>")
+vim.keymap.set("n", "<C-A-r>", "<cmd>resize +2<CR>")
 
 vim.opt.expandtab   = true
 vim.opt.shiftwidth  = 2
